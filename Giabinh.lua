@@ -80,7 +80,7 @@ local function findCatalogEntryByName(rawName)
 end
 
 local PET_SPAM_ICONS = {
-	-- ["Kitsune"] = "rbxassetid://...",
+	-- ["Kitsune"] = "rbxassetid://72031699538080",
 	-- ["Unicorn"] = "rbxassetid://...",
 	-- ["Nightflame"] = "rbxassetid://...",
 	-- ["Oni Tiger"] = "rbxassetid://...",
