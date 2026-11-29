@@ -33,7 +33,7 @@ local ADMIN_ROBLOX_USERNAME = "djia9243"
 local CUSTOM_ICON_ASSET = "rbxassetid://106041745164419"
 
 -- Cau hinh API Egg Tracker (dien URL ACLClouds va API Key neu muon lay du lieu truc tiep)
-local EGG_TRACKER_API_URL = ""
+local EGG_TRACKER_API_URL = "hirose.aclclouds.online"
 local EGG_TRACKER_API_KEY = "HrsEgg_8xP29LmQ7_5J9asetr8wEfroT2SrKkIwiGRhS2NYc0"
 local EGG_TRACKER_AUTO_REFRESH = true
 local EGG_TRACKER_REFRESH_INTERVAL = 15
