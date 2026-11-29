@@ -36,7 +36,7 @@ local CUSTOM_ICON_ASSET = "rbxassetid://106041745164419"
 local EGG_TRACKER_API_URL = "https://menuspam.binhnguyengia988.workers.dev"
 local EGG_TRACKER_API_KEY = "HrsEgg_8xP29LmQ7_5J9asetr8wEfroT2SrKkIwiGRhS2NYc0"
 local EGG_TRACKER_AUTO_REFRESH = true
-local EGG_TRACKER_REFRESH_INTERVAL = 15
+local EGG_TRACKER_REFRESH_INTERVAL = 5
 
 local SCRIPTS = {
 	Chilli = 'loadstring(game:HttpGet("https://raw.githubusercontent.com/tienkhanh1/spicy/main/Chilli.lua"))()',
